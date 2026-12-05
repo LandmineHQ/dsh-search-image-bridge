@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-search-image-bridge
+      name: '@local/dsh-search-image-bridge'
+      config: {}

@@ -1,0 +1,57 @@
+{
+  "name": "@local/dsh-search-image-bridge",
+  "version": "1.4.0",
+  "private": true,
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/LandmineHQ/dsh-search-image-bridge.git" },
+  "homepage": "https://github.com/LandmineHQ/dsh-search-image-bridge#readme",
+  "bugs": { "url": "https://github.com/LandmineHQ/dsh-search-image-bridge/issues" },
+  "description": "Connect models to DeepSeek search/fetch and OpenAI image generation/editing in a many-to-many tool blueprint.",
+  "type": "module",
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.2.3" },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-attachment": "0.2.2-rc.5",
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "endpoint.js",
+    "http.js",
+    "providers.js",
+    "routing.js",
+    "search.js",
+    "images.js",
+    "image-inputs.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "test"
+  ],
+  "scripts": {
+    "test": "node --test --test-isolation=none test/*.test.js",
+    "check": "node --check index.js && node --check client.js && node --check search.js && node --check images.js && node --check image-inputs.js && node --check http.js"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}

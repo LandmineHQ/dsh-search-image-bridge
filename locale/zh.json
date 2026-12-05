@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "搜索与生图桥接",
+    "description": "在单一 n:n 蓝图中将模型连接到 DeepSeek 格式的 web_search、web_fetch，以及标准 OpenAI Images 的 generate_image、edit_image，支持完整参数、文件或 JSON 引用编辑、流式图片及 GIF/SVG 输出。四个工具复选框位于同一列表，默认仅激活 web_search；左侧为模型，右侧为激活工具，同一模型可连接多个工具，同一工具也可连接多个模型。只有工具已激活且当前模型存在对应连线时才提供该工具。各工具使用当前模型所属 provider 的 Base URL 与凭据，密钥仅在 Host 内解析。默认路径为 /v1/tools/search、/v1/tools/fetch、/v1/images/generations、/v1/images/edits，图片结果保存为持久附件；请求可能产生费用。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

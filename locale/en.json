@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Search & image bridge",
+    "description": "Connects models to DeepSeek-format web_search and web_fetch, and to standard OpenAI Images generate_image and edit_image with complete parameters, multipart or JSON-reference editing, streaming, and GIF/SVG output in one many-to-many blueprint. Four tool checkboxes share one list, with only web_search active by default. Models are on the left and active tools on the right; each model can connect to multiple tools and each tool to multiple models. A tool is offered only when active and connected to the current model. Every tool uses its model provider's Base URL and credential, resolved only in the Host. Default paths are /v1/tools/search, /v1/tools/fetch, /v1/images/generations, and /v1/images/edits. Images return as durable attachments; requests may incur charges.",
+    "detail": "docs/DETAIL.md"
+  }
+}
